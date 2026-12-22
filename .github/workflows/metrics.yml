@@ -13,37 +13,49 @@ jobs:
       contents: write
 
     steps:
-      - name: Generate Metrics
+      - name: Generate GitHub Metrics
         uses: lowlighter/metrics@latest
 
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
-
           user: renqtooo
+
           template: terminal
 
-          base: header
-
+          # GENERAL CONFIGURATION
           config_timezone: Europe/Rome
+          config_display: large
+          config_order: base.header, isocalendar, languages, lines, habits, activity, stars
+
+          base: header
 
           # LANGUAGES
           plugin_languages: yes
           plugin_languages_limit: 4
+          plugin_languages_sections: most-used
 
           # LINES OF CODE
           plugin_lines: yes
           plugin_lines_sections: base
 
           # COMMIT CALENDAR
-          plugin_calendar: yes
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
 
-          # ACHIEVEMENTS
-          plugin_achievements: yes
-          plugin_achievements_display: compact
+          # CODING HABITS
+          plugin_habits: yes
+          plugin_habits_days: 14
+          plugin_habits_from: 200
 
-          # ORDER
-          config_order: base.header, languages, lines, calendar, achievements
+          # RECENT ACTIVITY
+          plugin_activity: yes
+          plugin_activity_limit: 5
+          plugin_activity_days: 14
 
+          # TOTAL STARS
+          plugin_stars: yes
+
+          # OUTPUT
           output_action: commit
           committer_branch: main
           committer_message: "chore: update GitHub metrics"
