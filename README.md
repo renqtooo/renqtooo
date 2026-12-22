@@ -1,3 +1,9 @@
+### `00 . FEATURED PROJECTS`
+
+| Repository | Description |
+|:---|:---|
+| 🌦️ [DRZL](https://github.com/renqtooo/DRZL) | DRZL - Dress smarter, wherever the weather takes you |
+
 ### `01 . TECH STACK`
 
 <p align="left">
@@ -21,11 +27,3 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/renqtooo/renqtooo/main/github-metrics.svg" width="100%" />
 </p>
-
----
-
-### `04 . FEATURED PROJECTS`
-
-| Repository | Description |
-|:---|:---|
-| [DRZL](https://github.com/renqtooo/DRZL) | DRZL - Dress smarter, wherever the weather takes you |
