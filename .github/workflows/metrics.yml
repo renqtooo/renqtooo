@@ -25,7 +25,7 @@ jobs:
           # GENERAL CONFIGURATION
           config_timezone: Europe/Rome
           config_display: large
-          config_order: base.header, isocalendar, languages, lines, habits, activity, stars
+          config_order: base.header, languages, lines, habits, activity, stars
 
           base: header
 
@@ -37,10 +37,6 @@ jobs:
           # LINES OF CODE
           plugin_lines: yes
           plugin_lines_sections: base
-
-          # COMMIT CALENDAR
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: half-year
 
           # CODING HABITS
           plugin_habits: yes
