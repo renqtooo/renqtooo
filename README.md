@@ -27,10 +27,3 @@
 | Repository | Description |
 |:---|:---|
 | [DRZL](https://github.com/renqtooo/DRZL) | DRZL - Dress smarter, wherever the weather takes you |
-
----
-
-```bash
-> Keep learning. Keep building.
-> exit 0
-```
