@@ -1,5 +1,3 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&height=130&color=0D1117&text=RENQTO&fontColor=39D353&fontSize=50&fontAlignY=55&desc=developer&descAlignY=80&descSize=13" width="100%" />
-
 ### `01 . TECH STACK`
 
 <p align="left">
