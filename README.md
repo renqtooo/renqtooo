@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/renqtooo/renqtooo/main/github-metrics.svg" width="160%" />
+  <img src="https://raw.githubusercontent.com/renqtooo/renqtooo/main/github-metrics.svg" width="100%" />
 </p>
 <p align="left">
   <img src="https://skillicons.dev/icons?i=vuejs,react,dotnet,supabase,python,java&theme=dark" height="32" />
