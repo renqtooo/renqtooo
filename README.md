@@ -6,9 +6,13 @@
     <td align="center" valign="middle">
       <img src="https://raw.githubusercontent.com/renqtooo/DRZL/refs/heads/main/assets/logo.png" height="80" />
     </td>
-    <td align="left" valign="middle" style="white-space: nowrap;">
-      <a href="https://github.com/renqtooo/DRZL"><strong>DRZL</strong></a>
-      | Dress smarter, wherever the weather takes you
+    <td align="left" valign="middle">
+      <div>
+        <a href="https://github.com/renqtooo/DRZL"><strong>DRZL</strong></a>
+      </div>
+      <div>
+        <sub>Dress smarter, wherever the weather takes you</sub>
+      </div>
     </td>
   </tr>
 </table>
