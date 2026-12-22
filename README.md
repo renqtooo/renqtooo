@@ -1,4 +1,4 @@
-FEATURED PROJECTS`
+**FEATURED PROJECTS**
 
 | Repository | Description |
 |:---|:---|
