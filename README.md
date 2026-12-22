@@ -16,7 +16,6 @@
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=renqtooo&label=PROFILE+VIEWS&color=37B34C&style=flat-square" />
-  <br>
   <img src="https://raw.githubusercontent.com/renqtooo/renqtooo/main/assets/total-stars.svg" />
 </p>
 
