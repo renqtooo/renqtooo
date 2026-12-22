@@ -17,7 +17,7 @@
 ### `03 . CODE ACTIVITY`
 
 <p align="center">
-  <img src="./github-metrics.svg?v=2" width="100%" />
+  <img src="https://raw.githubusercontent.com/renqtooo/renqtooo/main/github-metrics.svg" width="100%" />
 </p>
 
 ---
@@ -26,7 +26,7 @@
 
 | Repository | Description |
 |:---|:---|
-| [DRZL](https://github.com/renqtooo/renqtooo/DRZL) | DRZL - Dress smarter, wherever the weather takes you |
+| [DRZL](https://github.com/renqtooo/DRZL) | DRZL - Dress smarter, wherever the weather takes you |
 
 ---
 
