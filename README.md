@@ -17,7 +17,7 @@
 ### `03 . CODE ACTIVITY`
 
 <p align="center">
-  <img src="./github-metrics.svg" width="100%" />
+  <img src="./github-metrics.svg?v=2" width="100%" />
 </p>
 
 ---
