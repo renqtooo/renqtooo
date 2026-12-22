@@ -10,14 +10,10 @@
     </td>
     <td align="left" valign="middle">
       <div>
-        <a href="https://github.com/renqtooo/DRZL" style="color: inherit; text-decoration: none;">
-          <strong>DRZL</strong>
-        </a>
+        <a href="https://github.com/renqtooo/DRZL"><strong>DRZL</strong></a>
       </div>
       <div>
-        <a href="https://github.com/renqtooo/DRZL" style="color: inherit; text-decoration: none;">
-          <sub>Dress smarter, wherever the weather takes you</sub>
-        </a>
+        <sub>Dress smarter, wherever the weather takes you</sub>
       </div>
     </td>
   </tr>
