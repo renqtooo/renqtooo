@@ -14,6 +14,14 @@
 
 ---
 
+### `03 . CODE ACTIVITY`
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/renqtooo/renqtooo/main/github-metrics.svg" width="100%" />
+</p>
+
+---
+
 ### `04 . FEATURED PROJECTS`
 
 | Repository | Description |
