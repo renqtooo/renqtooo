@@ -13,45 +13,53 @@ jobs:
       contents: write
 
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Calculate total repository stars
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TOTAL_STARS=$(gh api --paginate \
+            "/users/renqtooo/repos?per_page=100&type=owner" \
+            --jq '.[].stargazers_count' | \
+            awk '{sum += $1} END {print sum+0}')
+
+          mkdir -p assets
+
+          cat > assets/total-stars.svg <<EOF
+          <svg xmlns="http://www.w3.org/2000/svg" width="170" height="35">
+            <rect width="170" height="35" rx="4" fill="#0D1117"/>
+            <text x="12" y="22" fill="#8B949E" font-family="monospace" font-size="11">TOTAL STARS</text>
+            <text x="158" y="22" text-anchor="end" fill="#39D353" font-family="monospace" font-weight="bold" font-size="13">★ $TOTAL_STARS</text>
+          </svg>
+          EOF
+
       - name: Generate GitHub Metrics
         uses: lowlighter/metrics@latest
-
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           user: renqtooo
 
           template: classic
 
-          # GENERAL CONFIGURATION
           config_timezone: Europe/Rome
           config_display: large
-          config_order: base.header, languages, lines, habits, activity, stars
+          config_order: base.header, languages, lines
 
           base: header
 
-          # LANGUAGES
           plugin_languages: yes
           plugin_languages_limit: 4
           plugin_languages_sections: most-used
 
-          # LINES OF CODE
           plugin_lines: yes
           plugin_lines_sections: base
 
-          # CODING HABITS
-          plugin_habits: yes
-          plugin_habits_days: 14
-          plugin_habits_from: 200
-
-          # RECENT ACTIVITY
-          plugin_activity: yes
-          plugin_activity_limit: 5
-          plugin_activity_days: 14
-
-          # TOTAL STARS
-          plugin_stars: yes
-
-          # OUTPUT
-          output_action: commit
-          committer_branch: main
-          committer_message: "chore: update GitHub metrics"
+      - name: Commit generated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add github-metrics.svg assets/total-stars.svg
+          git diff --cached --quiet || git commit -m "chore: update GitHub metrics"
+          git push
