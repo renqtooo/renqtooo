@@ -4,7 +4,7 @@
 <table>
   <tr>
     <td align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/renqtooo/DRZL/refs/heads/main/assets/logo.png" height="60" />
+      <img src="https://raw.githubusercontent.com/renqtooo/DRZL/refs/heads/main/assets/logo.png" height="80" />
     </td>
     <td align="left" valign="middle">
       <h3>
