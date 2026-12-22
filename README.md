@@ -9,11 +9,16 @@
       </a>
     </td>
     <td align="left" valign="middle">
-      <a href="https://github.com/renqtooo/DRZL" style="text-decoration: none; color: inherit;">
-        <strong>DRZL</strong>
-        <br />
-        <sub>Dress smarter, wherever the weather takes you</sub>
-      </a>
+      <div>
+        <a href="https://github.com/renqtooo/DRZL" style="color: inherit; text-decoration: none;">
+          <strong>DRZL</strong>
+        </a>
+      </div>
+      <div>
+        <a href="https://github.com/renqtooo/DRZL" style="color: inherit; text-decoration: none;">
+          <sub>Dress smarter, wherever the weather takes you</sub>
+        </a>
+      </div>
     </td>
   </tr>
 </table>
