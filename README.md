@@ -4,15 +4,16 @@
 <table>
   <tr>
     <td align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/renqtooo/DRZL/refs/heads/main/assets/logo.png" height="80" />
+      <a href="https://github.com/renqtooo/DRZL">
+        <img src="https://raw.githubusercontent.com/renqtooo/DRZL/refs/heads/main/assets/logo.png" height="80" />
+      </a>
     </td>
     <td align="left" valign="middle">
-      <div>
-        <a href="https://github.com/renqtooo/DRZL"><strong>DRZL</strong></a>
-      </div>
-      <div>
+      <a href="https://github.com/renqtooo/DRZL" style="text-decoration: none; color: inherit;">
+        <strong>DRZL</strong>
+        <br />
         <sub>Dress smarter, wherever the weather takes you</sub>
-      </div>
+      </a>
     </td>
   </tr>
 </table>
