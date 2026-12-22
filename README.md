@@ -1,8 +1,19 @@
 
 ### ` FEATURED PROJECTS `
-| Repository | Description |
-|:---|:---|
-| 🌦️ [**DRZL**](https://github.com/renqtooo/DRZL) | Dress smarter, wherever the weather takes you |
+
+<table>
+  <tr>
+    <td align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/renqtooo/DRZL/refs/heads/main/assets/logo.png" height="60" />
+    </td>
+    <td align="left" valign="middle">
+      <h3>
+        <a href="https://github.com/renqtooo/DRZL">DRZL</a>
+        | Dress smarter, wherever the weather takes you
+      </h3>
+    </td>
+  </tr>
+</table>
 
 ---
 
