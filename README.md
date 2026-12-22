@@ -16,8 +16,6 @@
 
 ### `03 . CODE ACTIVITY`
 
-<!-- GitHub Metrics: generated automatically using GitHub Actions -->
-
 <p align="center">
   <img src="./github-metrics.svg" width="100%" />
 </p>
